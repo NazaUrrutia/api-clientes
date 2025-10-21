@@ -27,7 +27,7 @@ CREATE TABLE IF NOT EXISTS clientes (
 
 INSERT INTO clientes (nombres, apellidos, fecha_nacimiento, cuit, domicilio, telefono, email)
 VALUES
-('Nazarena', 'Urrutia', '2000-05-12', '20-42652015-5', 'Calle 151', '2995883295', 'nazarenaurrutia@gmail.com'),
+('Nazarena', 'Urrutia', '2000-05-12', '20-47847915-5', 'Calle 151', '2996445825', 'nazarenaurrutia@gmail.com'),
 ('Daniel', 'Perez', '1995-02-25', '27-98765432-1', 'Calle 151', '2993333333', 'daniel@gmail.com');
 ('Kumi', 'Perez', '2025-06-15', '27-12345679-1', 'Calle 151', '2991111131', 'kumi@gmail.com');
 
